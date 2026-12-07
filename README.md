@@ -121,15 +121,15 @@ Features:
 
 | Resume Analysis | Job Description Matching |
 |---|---|
-| ![alt text](image.png) | ![alt text](image-1.png) |
+| ![Resume Analysis](screenshots/image.png) | ![Job Description Matching](screenshots/image1.png) |
 
 | Skill Gap Analysis | AI Career Roadmap |
 |---|---|
-| ![alt text](image-2.png) | ![alt text](image-3.png) |
+| ![Skill Gap Analysis](screenshots/image2.png) | ![AI Career Roadmap](screenshots/image3.png) |
 
 | Mock Interview | Cover Letter Generator |
 |---|---|
-| ![alt text](image-4.png) | ![alt text](image-5.png) |
+| ![Mock Interview](screenshots/image4.png) | ![Cover Letter Generator](screenshots/image5.png) |
 
 ---
 
