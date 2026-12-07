@@ -1,8 +1,10 @@
-# 🚀 AI Career Assistant
+# 🚀 AI Resume Analyzer & Career Assistant
 
-An AI-powered Career Guidance Platform that helps users analyze resumes, identify skill gaps, match resumes with job descriptions, generate personalized career roadmaps, practice interviews, and create AI-generated cover letters.
+An AI-powered career guidance platform built using Python, Streamlit, Machine Learning, NLP, and Gemini AI.
 
-Built using Python, Streamlit, Machine Learning, NLP, and Gemini AI.
+Analyze resumes, evaluate job-description compatibility, identify skill gaps, generate personalized career roadmaps, practice mock interviews, and create tailored cover letters — all in one platform.
+
+🌐 **[Live Demo](https://ai-resume-analyzer-ahbdafdq8tjbjb7jwhanpc.streamlit.app/)** | 💻 **[GitHub Repository](https://github.com/SakshiG13arg/AI-Resume-Analyzer.git)**
 
 ---
 
@@ -113,6 +115,24 @@ Features:
 
 ---
 
+## 📸 Application Preview
+
+<!-- Add screenshots of your deployed application here -->
+
+| Resume Analysis | Job Description Matching |
+|---|---|
+| ![alt text](image.png) | ![alt text](image-1.png) |
+
+| Skill Gap Analysis | AI Career Roadmap |
+|---|---|
+| ![alt text](image-2.png) | ![alt text](image-3.png) |
+
+| Mock Interview | Cover Letter Generator |
+|---|---|
+| ![alt text](image-4.png) | ![alt text](image-5.png) |
+
+---
+
 # 🛠 Tech Stack
 
 ## Frontend
@@ -147,10 +167,9 @@ Features:
 # 📂 Project Structure
 
 ```text
-AI-Career-Assistant/
+AI-Resume-Analyzer/
 │
 ├── app.py
-│
 ├── modules/
 │   ├── chatbot.py
 │   ├── recommender.py
@@ -163,10 +182,10 @@ AI-Career-Assistant/
 │
 ├── requirements.txt
 ├── README.md
+├── runtime.txt
 ├── .gitignore
-│
 └── .streamlit/
-```
+    └── secrets.toml  (local only; not committed)
 
 ---
 
@@ -221,6 +240,22 @@ __pycache__/
 
 ---
 
+## ☁️ Deployment
+
+The application is deployed using Streamlit Community Cloud.
+
+🌐 **Live Application:** [Open AI Resume Analyzer](https://ai-resume-analyzer-ahbdafdq8tjbjb7jwhanpc.streamlit.app/)
+
+To deploy your own version:
+
+1. Fork this repository.
+2. Connect your GitHub account to Streamlit Community Cloud.
+3. Select `app.py` as the main application file.
+4. Add your `GEMINI_API_KEY` in Streamlit Secrets.
+5. Deploy the application.
+
+---
+
 # ▶️ Run Application
 
 ```bash
@@ -256,14 +291,13 @@ This project demonstrates:
 
 ---
 
-# 🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - User Authentication
 - Resume Ranking System
 - Database Integration
 - Vector Database Support
-- LangChain Integration
-- RAG-based Career Assistant
+- RAG-Based Career Assistant
 - Resume Builder
 - Interview Analytics Dashboard
 - Real-Time Job Listings
